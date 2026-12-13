@@ -1,0 +1,1 @@
+This is a small project to practice with the stuff i learned on some coursera course i took. i practiced with sql git and python. Later on i want to grab data from a csv file and order it into a database.
