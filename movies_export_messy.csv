@@ -1,0 +1,33 @@
+movie_id,title,release_year,genres,rating,runtime,budget,box_office,release_date,submitted_by,notes
+1,Inception,2010,Sci-Fi|Thriller,8.8,148 min,"$160,000,000","$836,800,000",2010-07-16,anna.devries@filmhub.nl,
+2,  the matrix ,1999,"Sci-Fi, Action",8.7/10,2h 16m,63M,467M,31/03/1999,ANNA.DEVRIES@FILMHUB.NL,cult classic
+3,INTERSTELLAR,2014,sci-fi/drama,8.7,169,$165M,773000000,Nov 7 2014,tom.bakker@filmhub.nl,
+4,The Dark Knight,2008,Action|Crime|Drama,9.0,152 min,185M,"$1,006,000,000",2008-07-18,tom.bakker@filmhub.nl,Best villain?
+5,Parasite,2019,"Thriller, Drama",8.5,132 min,$11.4M,263M,2019-05-30,sara.jansen@filmhub.nl,"Korean, subtitles"
+6,spirited away,2001,Animation|Fantasy,8.6,2h 5m,19M,395M,20/07/2001,sara.jansen@filmhub,
+7,Pulp Fiction,1994,"Crime, Drama",8.9,154 min,"$8,500,000",213M,1994-10-14,anna.devries@filmhub.nl,
+8,Forrest Gump,1994,Drama|Romance,8.8/10,142,$55M,$678M,Jul 6 1994,tom.bakker@filmhub.nl,
+9,Gladiator,2000,"Action, Drama",8.5,2h 35m,103M,460M,2000-05-05,,missing submitter
+10,Toy Story,1995,Animation|Family,8.3,81 min,"$30,000,000",394M,1995-11-22,sara.jansen@filmhub.nl,
+11,Titanic,1997,Romance|Drama,7.9,3h 14m,200M,"$2,264,000,000",19/12/1997,tom.bakker@filmhub.nl,Longest runtime in list
+12,Avatar,2009,Sci-Fi|Adventure,7.9,162 min,$237M,2.92B,2009-12-18,anna.devries@filmhub.nl,box office written as 2.92B
+13,The Lion King,1994,"animation, family",8.5,88 min,45M,$968M,Jun 24 1994,sara.jansen@filmhub.nl,
+14,Jurassic Park,1993,Sci-Fi|Adventure,8.2,127 min,"$63,000,000",1030M,1993-06-11,tom.bakker@filmhub.nl,
+15,Fight Club,1999,Drama,8.8,2h 19m,63M,$101M,15/10/1999,anna.devries@filmhub.nl,spoilers in notes!
+16,Whiplash,2014,Drama|Music,8.5,106 min,$3.3M,49M,2014-10-10,sara.jansen@filmhub.nl,
+17,Mad Max: Fury Road,2015,"Action, Sci-Fi",8.1,120,150M,$380M,May 15 2015,tom.bakker@filmhub.nl,
+18,Coco,2017,Animation|Family|Music,8.4,105 min,$175M,807M,2017-11-22,sara.jansen@filmhub.nl,
+19,Get Out,2017,Horror|Thriller,7.8/10,104 min,4.5M,$255M,24/02/2017,anna.devries@filmhub.nl,
+20,Everything Everywhere All at Once,2022,"Sci-Fi, Comedy, Action",7.8,2h 19m,25M,$143M,2022-03-25,tom.bakker@filmhub.nl,
+21,Dune,2021,Sci-Fi|Adventure,8.0,155 min,"$165,000,000",$407M,Oct 22 2021,sara.jansen@filmhub.nl,
+22,Oppenheimer,2023,"Drama, History",8.3,180 min,100M,975M,2023-07-21,anna.devries@filmhub.nl,
+23,Spider-Man: Into the Spider-Verse,2018,Animation|Action,8.4,117 min,$90M,384M,14/12/2018,tom.bakker@filmhub.nl,title has a colon and a hyphen
+24,The Godfather,1972,Crime|Drama,9.2,2h 55m,$6M,250M,1972-03-24,sara.jansen@filmhub.nl,
+25,Alien,1979,"Horror, Sci-Fi",8.5,117 min,11M,$104M,Jun 22 1979,anna.devries@filmhub.nl,
+26,Back to the Future,1985,Sci-Fi|Comedy,8.5,116 min,$19M,388M,1985-07-03,tom.bakker@filmhub.nl,
+27,INCEPTION ,2010,"Sci-Fi, Thriller",8.8,148 min,160M,836M,2010-07-16,sara.jansen@filmhub.nl,duplicate of id 1?
+28,The Room,2003,Drama,N/A,99 min,$6M,$0.2M,27/06/2003,anna.devries@filmhub.nl,so bad it's good
+29,,,,,,,,,tom.bakker@filmhub.nl,"title missing, row is junk"
+30,Untitled Project,N/A,,,,,,,not-an-email,"placeholder, delete me"
+31,Cars 2,2011,Animation|Family,6.1,106 min,200M,$562M,2011-06-24,sara.jansen@filmhub.nl,
+32,the matrix,1999,Sci-Fi|Action,8.7,136 min,$63M,467M,1999-03-31,tom.bakker@filmhub.nl,duplicate of id 2?
