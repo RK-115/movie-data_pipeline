@@ -14,22 +14,16 @@ class Movie():
 
 
 movies = []
-
 # create movie instances
 with open("movies_export_messy.csv", "r") as file:
     rows = csv.DictReader(file)
     for row in rows:
-            if len(rows)(row(Movie(name =row["title"], release_year=row["release_year"], genres=row["genres"]))) == None:
-                pass
-            else:
-                movies.append(Movie(name =row["title"], release_year=row["release_year"], genres=row["genres"]))
+        movie = (Movie(name =row["title"], release_year=row["release_year"], genres=row["genres"]))
+        if movie.release_year is not None:
+            movies.append(movie)
+print(movies)
 
-print(movies[29].name, movies[29].release_year, movies[29].genres)
 
-        # if row["release_year"] == None:
-        #     pass
-        # else:
-     
 # Tests
 
 # lionking = Movie(name ="Lion King", release_year =2002, genres=["adventure"])
