@@ -11,7 +11,8 @@ class Movie():
         except ValueError:
             self.release_year = None
         self.genres = genres.split("|")
-
+    def __str__(self):
+        return f"Movie name:{self.name}, Release Date:{self.release_year}, Genres:{', '.join(self.genres)}"
 
 movies = []
 # create movie instances
@@ -21,7 +22,7 @@ with open("movies_export_messy.csv", "r") as file:
         movie = (Movie(name =row["title"], release_year=row["release_year"], genres=row["genres"]))
         if movie.release_year is not None:
             movies.append(movie)
-print(movies)
+print(movies[0])
 
 
 # Tests
