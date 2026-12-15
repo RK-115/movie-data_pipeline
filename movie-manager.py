@@ -35,28 +35,28 @@ def remove_movie() -> None:
     else:
         print("Movie does not exist in the database.")
 
+def main():
+    while True:
+        choice = input("Want to Insert a movie, delete, Get or Stop [I/D/G/S]: ").lower()
 
-while True:
-    choice = input("Want to Insert a movie, delete, Get or Stop [I/D/G/S]: ").lower()
-
-    if choice == "i":
-        namechoice = input("Insert movie name: ").lower()
-        if movie_exists(namechoice):
-            print("Movie already exists!")
+        if choice == "i":
+            namechoice = input("Insert movie name: ").lower()
+            if movie_exists(namechoice):
+                print("Movie already exists!")
+            else:
+                insert(namechoice)
+        elif choice == "d":
+            remove_movie()
+        elif choice == "s":
+            break
+        elif choice == "g":
+            idchoice = input("Insert movie ID: ").lower()
+            if idchoice.isdigit():
+                print(get_movie_name(int(idchoice)))
+            else:
+                print("invalid input!")
         else:
-            insert(namechoice)
-    elif choice == "d":
-        remove_movie()
-    elif choice == "s":
-        break
-    elif choice == "g":
-        idchoice = input("Insert movie ID: ").lower()
-        if idchoice.isdigit():
-            print(get_movie_name(int(idchoice)))
-        else:
-            print("invalid input!")
-    else:
-        print("Invalid input!")
+            print("Invalid input!")
 
     
 
