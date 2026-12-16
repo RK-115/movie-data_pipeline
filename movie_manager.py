@@ -1,5 +1,4 @@
 import sqlite3
-import os
 from movie import load_movies
 
 movies = load_movies("movies_export_messy.csv")
