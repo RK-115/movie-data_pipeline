@@ -14,15 +14,23 @@ class Movie():
     def __str__(self):
         return f"Movie name:{self.name}, Release Date:{self.release_year}, Genres:{', '.join(self.genres)}"
 
-movies = []
+
 # create movie instances
 with open("movies_export_messy.csv", "r") as file:
+    movies = []
     rows = csv.DictReader(file)
+    seen_movies = set()
+
     for row in rows:
         movie = (Movie(name =row["title"], release_year=row["release_year"], genres=row["genres"]))
-        if movie.release_year is not None:
-            movies.append(movie)
-print(movies[0])
+        normalized = movie.name.lower().strip()
+        if normalized not in seen_movies:
+            seen_movies.add(normalized)
+            if movie.release_year is not None:
+                movies.append(movie)
+            
+print(len(movies))
+
 
 
 # Tests
