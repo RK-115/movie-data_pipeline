@@ -1,8 +1,10 @@
 import csv
 
 
-# Classes and Functions-
 class Movie():
+    """
+    attributes a name, release year and genre/s to an instance when called
+    """
     def __init__(self, name:str, release_year:int, genres:list) -> None:
         self.name = name
         try:
@@ -15,7 +17,11 @@ class Movie():
 
 
 # create movie instances and append to list called movies
-def load_movies(filename):
+def load_movies(filename:str) -> list:
+    """
+    This function reads the data checks for duplicates or faulty data
+    and appends to a list
+    """
     with open(filename, "r") as file:
         
         movies = []
@@ -30,17 +36,3 @@ def load_movies(filename):
                 if movie.release_year is not None:
                     movies.append(movie)
     return movies
-            
-
-# Tests
-
-# lionking = Movie(name ="Lion King", release_year =2002, genres=["adventure"])
-
-# print(lionking.name, lionking.release_year, *lionking.genres)
-
-# avatar = Movie(name="Avatar", release_year =2007, genres=["sci-fi","adventure"])
-
-# print(avatar.name, avatar.release_year, *avatar.genres)
-
-# if "sci-fi" in avatar.genres:
-#     print("True")
