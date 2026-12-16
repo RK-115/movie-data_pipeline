@@ -1,13 +1,20 @@
 import sqlite3
 
+from movie import Movie, load_movies
+
+movies = load_movies("movies_export_messy.csv")
+
 conn = sqlite3.connect("sql.db")
 cursor = conn.cursor()
-cursor.execute("CREATE TABLE IF NOT EXISTS movies (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT)")
+cursor.execute("CREATE TABLE IF NOT EXISTS movies (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT, release_year INTEGER, genres TEXT )")
 
-def insert(name) -> None:
-    """inserts a value into the database"""   
-    cursor.execute("INSERT INTO movies (name) VALUES (?)", (name,))
-    conn.commit()
+def insert(movie) -> None:
+    """inserts a value into the database"""
+
+    if not movie_exists() :
+        cursor.execute("INSERT INTO movies (name, release_year, genres) VALUES (?, ?, ?)", (movie.name, movie.release_year, "|".join(movie.genres)))
+
+
 def get_movie_name(getal:int) -> str : 
     """Gets a movie name out the table MOVIEs"""
     cursor.execute("SELECT name FROM movies WHERE id = ?",(getal,))
@@ -17,7 +24,7 @@ def get_movie_name(getal:int) -> str :
     return row[0]
 
 def movie_exists(name) -> bool:
-    cursor.execute("SELECT id FROM movies WHERE name = ?", (name,))
+    cursor.execute("SELECT name FROM movies WHERE name = ?", (name,))
     row = cursor.fetchone()
     return row is not None
 
@@ -44,6 +51,9 @@ def main():
             if movie_exists(namechoice):
                 print("Movie already exists!")
             else:
+                release_year_choice = input("Insert movie release year: ")
+                if release_year_choice.isdigit():
+                    cursor.execute("FROM")
                 insert(namechoice)
         elif choice == "d":
             remove_movie()
@@ -58,7 +68,14 @@ def main():
         else:
             print("Invalid input!")
 
-    
+cursor.execute("SELECT COUNT(*) from movies")
+row = cursor.fetchone()
+print(row)
+
+
+for movie in movies:
+    if not movie_exists(movie.name):
+        insert(movie)
 
 conn.commit()
 conn.close()
