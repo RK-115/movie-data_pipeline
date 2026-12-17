@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Stats</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <h1>Movies by Genre</h1>
+    <canvas id="genreChart" style="max-width: 600px;"></canvas>
+
+    <script>
+        const genreData = {{ genre_counts | tojson }};
+        const labels = Object.keys(genreData);
+        const counts = Object.values(genreData);
+
+        new Chart(document.getElementById("genreChart"), {
+            type: "bar",
+            data: {
+                labels: labels,
+                datasets: [{
+                    label: "Number of Movies",
+                    data: counts
+                }]
+            }
+        });
+    </script>
+</body>
+</html>

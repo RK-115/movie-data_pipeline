@@ -20,7 +20,7 @@ def insert(movie) -> None:
     inserts a movie into the database
     """
     if not movie_exists(movie.name) :
-        cursor.execute("INSERT INTO movies (name, release_year, genres) VALUES (?, ?, ?)", (movie.name, movie.release_year, "|".join(movie.genres)))
+        cursor.execute("INSERT INTO movies (name, release_year, genres) VALUES (?, ?, ?)", (movie.name, movie.release_year, ", ".join(movie.genres)))
         conn.commit()
 
 def movie_exists(name) -> bool:
